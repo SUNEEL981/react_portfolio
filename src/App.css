@@ -1,0 +1,230 @@
+/*.App {
+  text-align: center;
+  background-color: #1b102b;
+  min-height: 100vh;
+  color: white;
+  padding: 2rem;
+}
+.App-header {
+  margin-top: 5rem;
+}
+*/
+/* File: App.css */
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #251717;
+  color: #333;
+}
+
+/* Header */
+header {
+  background: #111;
+  color: #982d2d;
+  padding: 1rem 2rem;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+}
+
+.nav-links a:hover {
+  color: #9d87d4;
+}
+
+/* Hamburger */
+.hamburger {
+  display: none;
+  font-size: 1.8rem;
+  cursor: pointer;
+  color: white;
+}
+
+/* Hero Section */
+.hero {
+  background: #1b102b;
+  color: white;
+  padding: 5rem 2rem;
+  text-align: center;
+}
+
+.hero span {
+  color: #d9bf14;
+}
+
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.profile-pic {
+  width: 150px;
+  max-width: 100%;
+  height: auto;
+  border-radius: 50%;
+  border: 4px solid #fff;
+  object-fit: cover;
+  margin-bottom: 1rem;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Skills, Projects, Contact Sections */
+.skills,
+.projects,
+.contact {
+  padding: 3rem 2rem;
+  max-width: 900px;
+  margin: auto;
+}
+
+.skills {
+  background-color: #1f1b1b;
+  color: #eee;
+}
+
+.skills ul {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  list-style: none;
+  justify-content: center;
+  margin-top: 1rem;
+}
+
+.skills li {
+  padding: 10px 20px;
+  border-radius: 5px;
+}
+
+.projects {
+  color: #fff;
+}
+
+.contact {
+  color: hsla(0, 87%, 50%, 0.73);
+}
+
+.project-card {
+  color: #fff;
+  background: #f17575;
+  padding: 1rem;
+  margin-top: 1rem;
+  border-left: 4px solid #3d4bce;
+  border-right: 4px solid #94e659;
+  border-bottom: 4px solid #94e659;
+  border-top: 8px solid #425065;
+}
+
+.project-card:hover {
+  background-color: #073b31;
+}
+
+/* Contact Form */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 400px;
+  margin: auto;
+}
+
+input,
+textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+button {
+  padding: 10px;
+  background: #00b894;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+button:hover {
+  background: #019875;
+}
+
+/* Footer */
+footer {
+  background: #111;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  margin-top: 2rem;
+}
+
+/* Skill ID Styles */
+#f {
+  background-color: #d9bf14;
+}
+
+#h {
+  background-color: #073b31;
+  color: white;
+}
+
+#i {
+  background-color: #ca3030;
+  color: #eee;
+}
+
+#ij {
+  background-color: #111;
+  color: #ccc;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .nav-links {
+    position: absolute;
+    top: 70px;
+    right: 0;
+    background: #db2323;
+    flex-direction: column;
+    width: 100px;
+    padding: 1rem;
+    display: none;
+    z-index: 999;
+  }
+
+  .nav-links.show {
+    display: flex;
+  }
+
+  .hamburger {
+    display: block;
+  }
+
+  .hero {
+    background-color: #b37878;
+  }
+
+  .project-card {
+    background-color: #681717;
+  }
+}
