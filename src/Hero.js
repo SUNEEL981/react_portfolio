@@ -1,4 +1,3 @@
-import profilePic from'./suneelphoto.jpg';
 import React from 'react';
 
 function Hero() {

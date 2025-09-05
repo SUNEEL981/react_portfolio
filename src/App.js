@@ -1,21 +1,5 @@
-/*import React from 'react';
-import './App.css';
 
-function App() {
-  return (
-    <div className="App">
-      <header className="App-header">
-        <h1>Hello, I'm Suneel Yadav</h1>
-        <p>This is my portfolio built with React.</p>
-      </header>
-    </div>
-  );
-}
-
-export default App;
-*/
 // File: App.js
-
 import React, { useEffect } from 'react';
 import './App.css';
 import profilePic from './suneelphoto.jpg';
@@ -40,35 +24,12 @@ function App() {
       });
     });
 
-    // Typewriter Effect
-    const words = ["Frontend Developer", "React Developer", "Web Designer", "I am a cpp developer"];
+   const words = ["Frontend Developer", "React Developer", "Web Designer", "I am a cpp developer"];
     let i = 0;
     let textPos = 0;
     let speed = 150;
     let typedText = document.querySelector(".typed-text");
 
-    /*const typeEffect = () => {
-      if(textPos === 0) typedText.textContent='';
-      if (textPos < words[i].length) {
-        typedText.textContent += words[i].charAt(textPos);
-        textPos++;
-        setTimeout(typeEffect, speed);
-      } else {
-        setTimeout(eraseEffect, 1500);
-      }
-    };
-
-    const eraseEffect = () => {
-      if (textPos > 0) {
-        typedText.textContent = words[i].substring(0, textPos - 1);
-        textPos--;
-        setTimeout(eraseEffect, speed);
-      } else {
-        i = (i + 1) % words.length;
-        setTimeout(typeEffect, speed);
-      }
-    };
-    */
    const typeEffect = () => {
   if (!typedText) return;
 
@@ -79,7 +40,8 @@ function App() {
     setTimeout(typeEffect, speed);
   } else {
     setTimeout(eraseEffect, 1500);
-  }
+  } // Typewriter Effect
+    
 };
 
 const eraseEffect = () => {
@@ -98,21 +60,21 @@ const eraseEffect = () => {
 
     typeEffect();
   }, []);
-
-  return (
+return (
     <>
-      <header>
-        <nav className="navbar">
-          <h1 className="logo">Suneel.Yadav</h1>
-          <div className="hamburger">☰</div>
-          <ul className="nav-links" id="nav-links">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
-          </ul>
-        </nav>
-      </header>
+    <header>
+      <nav className="navbar">
+        <h1 className="logo">Suneel.Yadav</h1>
+        <ul className="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+      
+    
 
       <section id="home" className="hero">
         <div className="hero-content">
@@ -148,16 +110,17 @@ const eraseEffect = () => {
           <p>React-based weather app using OpenWeather API.</p>
         </div>
       </section>
+       <section id="contact" className="contact">
+      <h2>Contact Me</h2>
+      <form>
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Your Email" required />
+        <textarea placeholder="Your Message" required></textarea>
+        <button type="submit">Send</button>
+      </form>
+    </section>
 
-      <section id="contact" className="contact">
-        <h2>Contact Me</h2>
-        <form>
-          <input type="text" placeholder="Your Name" required />
-          <input type="email" placeholder="Your Email" required />
-          <textarea placeholder="Your Message" required></textarea>
-          <button type="submit">Send</button>
-        </form>
-      </section>
+      
 
       <footer>
         <p>© 2025 Suneel Yadav | All Rights Reserved</p>
@@ -166,4 +129,5 @@ const eraseEffect = () => {
   );
 }
 
-export default App;
+
+  export default App;

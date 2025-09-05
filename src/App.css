@@ -1,17 +1,4 @@
-/*.App {
-  text-align: center;
-  background-color: #1b102b;
-  min-height: 100vh;
-  color: white;
-  padding: 2rem;
-}
-.App-header {
-  margin-top: 5rem;
-}
-*/
-/* File: App.css */
 
-/* Reset */
 * {
   margin: 0;
   padding: 0;
@@ -26,12 +13,14 @@ body {
 
 /* Header */
 header {
+  position:sticky;
   background: #111;
   color: #982d2d;
   padding: 1rem 2rem;
 }
 
 .navbar {
+  position: sticky;
   display: flex;
   justify-content: space-between;
   align-items: center;
